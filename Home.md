@@ -1,1 +1,1 @@
-Welcome to the RG31-crna-rupa wiki!
+[Prva nedelja](https://github.com/MATF-RG19/RG31-crna-rupa/wiki/Prva-nedelja)
