@@ -7,3 +7,5 @@
 [Cetvrta nedelja](https://github.com/MATF-RG19/RG31-crna-rupa/wiki/Cetvrta-nedelja)
 
 [Peta nedelja](https://github.com/MATF-RG19/RG31-crna-rupa/wiki/Peta-nedelja)
+
+[Sesta nedelja](https://github.com/MATF-RG19/RG31-crna-rupa/wiki/Sesta-nedelja)
