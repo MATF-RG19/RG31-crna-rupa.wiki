@@ -1,3 +1,4 @@
+# Uradjneo
 Ove nedelje sam uspela da napravim rupu i da se ona krece. Dodati su neki privremeni objekti na scenu. Pokusala sam da podesim pomeranje kamere zajedno sa kamerom, ali to jos nisam dobro modelovala. rekonstruisala sam izgled projekta tj ubacila sve u c fajlove i popravila sam make fajl.
 
 **Sledeca nedelja:**
